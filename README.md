@@ -32,8 +32,7 @@ runs. It writes a per-window CSV of in/out and occupancy.
 
 ## Accuracy
 
-Count IN/OUT by hand on a clip and compare with the system. Say how you counted.
-(Fill the dashes after labeling; they mark what to measure, not a claimed score.)
+Count IN/OUT by hand on a clip and compare with the system.
 
 | Clip | start | end | hand IN | sys IN | hand OUT | sys OUT | IN error | OUT error |
 |------|------:|----:|--------:|-------:|---------:|--------:|---------:|---------:|

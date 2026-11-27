@@ -32,7 +32,7 @@ runs. It writes a per-window CSV of in/out and occupancy.
 
 ## Accuracy
 
-Count IN/OUT by hand on a clip and compare with the system.
+Counted IN/OUT by hand on a clip and compared with the system prediction.
 
 | Clip | start | end | hand IN | sys IN | hand OUT | sys OUT | IN error | OUT error |
 |------|------:|----:|--------:|-------:|---------:|--------:|---------:|---------:|

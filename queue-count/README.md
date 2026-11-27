@@ -58,9 +58,6 @@ timestamp (`30.png`, `60.png`, … `270.png`).
 
 ### Alerts
 
-List the alerts you expect from the clip by hand, then report how many the
-system **found**, **missed**, and **raised wrongly** (false alerts).
-
 | Alert type | Expected (hand) | Found | Missed | False |
 |------------|----------------:|------:|-------:|------:|
 | queue_alert | 0 | 0 | 0 | 0 |
